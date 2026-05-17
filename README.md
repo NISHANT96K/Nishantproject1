@@ -1,4 +1,4 @@
 # Nishantproject1
 my first Git Ropsitory
 <br>
-Author - Nishant Kasar
+Author - Nishant P Kasar
